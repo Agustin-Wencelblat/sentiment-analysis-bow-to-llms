@@ -152,7 +152,7 @@ Algunas decisiones que no se ven en la tabla final pero cambian los resultados:
 ## Estructura del repo
 
 ```
-nlp_TPs/
+sentiment-analysis-bow-to-llms/
 ├── notebooks/
 │   └── experimentos.ipynb      # corre todo en Colab y actualiza este README
 ├── src/
